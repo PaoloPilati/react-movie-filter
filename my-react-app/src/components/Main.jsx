@@ -34,7 +34,7 @@ useEffect(() => {
     {filteredMovies.map((movie, index) => (
       <div className="col-md-4 mb-3" key={index}>
         <div className="card p-3">
-          <h5>{movie.title}</h5>
+          <h2>{movie.title}</h2>
           <p className="text-muted">{movie.genre}</p>
         </div>
       </div>
