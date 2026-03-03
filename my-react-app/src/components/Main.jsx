@@ -12,6 +12,8 @@ useEffect(() => {
       );
 }, [selectedGenre]);
 
+function Main() {
+  return(
 <main className="container my-5">
 
   <div className="row mb-4">
@@ -42,3 +44,7 @@ useEffect(() => {
   </div>
 
 </main>
+
+)}
+
+export default Main;
